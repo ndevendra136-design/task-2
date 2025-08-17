@@ -1,0 +1,113 @@
+/* General styling */
+body {
+  font-family: Arial, sans-serif;
+  margin: 20px;
+  background:rgba(10, 9, 9, 0.933);
+}
+/* Contact form */
+.contact {
+  background:#0ad9e3;
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+}
+.contact label {
+  margin-top: 10px;
+}
+.contact input[type="text"],
+.contact input[type="email"] {
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.contact input[type="submit"] {
+  margin-top: 15px;
+  padding: 10px;
+  background:#ccc(190, 103, 11);
+  color:black;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.contact input[type="submit"]:hover {
+  background: darkcyan;
+}
+
+/* Responsive layout */
+.layout {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav main"
+    "nav aside"
+    "footer footer";
+  grid-template-columns: 1fr 2fr;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+.layout > * {
+  background:#0ad9e3;
+  padding: 15px;
+  border-radius: 10px;
+}
+header { grid-area: header; }
+nav { grid-area: nav; }
+main { grid-area: main; }
+aside { grid-area: aside; }
+footer { grid-area: footer; }
+
+/* Responsive media query */
+@media (max-width: 600px) {
+  .layout {
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "aside"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+}
+
+/* To-do list */
+.todo {
+  background:#0ad9e3;;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+.todo input {
+  padding: 8px;
+  margin-right: 5px;
+}
+.todo button {
+  padding: 8px 12px;
+  background: whitesmoke;
+  color: rgb(12, 12, 12);
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.todo button:hover {
+  background: darkcyan;
+}
+.todo ul {
+  margin-top: 15px;
+  padding-left: 20px;
+}
+.todo li {
+  margin: 5px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.todo li button {
+  background: rgb(252, 5, 5);
+  padding: 3px 8px;
+  border-radius: 5px;
+}
